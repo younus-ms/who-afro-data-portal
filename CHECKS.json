@@ -1,0 +1,2063 @@
+{
+  "browser": "159.0.8154.58",
+  "js_errors": [],
+  "console_errors": [],
+  "external_requests": [],
+  "checked": [
+    {
+      "figure": "ar overview dpc9011 EGY 2023",
+      "rendered": "60.264708",
+      "independent": "60.264707695068665"
+    },
+    {
+      "figure": "ar overview dpc9011 MAR 2023",
+      "rendered": "62.989332",
+      "independent": "62.98933215177527"
+    },
+    {
+      "figure": "ar overview dpc0118 ZAF 2025",
+      "rendered": "65",
+      "independent": "65.0"
+    },
+    {
+      "figure": "ar series dpc9011 EGY 2000",
+      "rendered": "58.153916",
+      "independent": "58.15391618458138"
+    },
+    {
+      "figure": "ar comparison dpc9011 EGY minus SDN 2021",
+      "rendered": "0.231695",
+      "independent": "0.23169495188378"
+    },
+    {
+      "figure": "ar comparison dpc9011 EGY minus MAR 2023",
+      "rendered": "-2.724624",
+      "independent": "-2.724624456706605"
+    },
+    {
+      "figure": "ar scenario forward dpc0099 ZAF 2024->2027",
+      "rendered": "1.614831",
+      "independent": "1.614830867"
+    },
+    {
+      "figure": "ar scenario reverse dpc0099 ZAF 2024->2027",
+      "rendered": "1.000056",
+      "independent": "1.000056377666666666666666667"
+    },
+    {
+      "figure": "ar scenario forward dpc0100 ZAF 2024->2027",
+      "rendered": "4,637.5",
+      "independent": "4637.5"
+    },
+    {
+      "figure": "ar scenario reverse dpc0100 ZAF 2024->2027",
+      "rendered": "-1",
+      "independent": "-1.000"
+    },
+    {
+      "figure": "ar scenario forward dpc0112 ZAF 2025->2028",
+      "rendered": "68.5",
+      "independent": "68.5"
+    },
+    {
+      "figure": "ar scenario reverse dpc0112 ZAF 2025->2028",
+      "rendered": "1",
+      "independent": "1.000"
+    },
+    {
+      "figure": "ar scenario forward dpc0114 ZAF 2025->2028",
+      "rendered": "67.5",
+      "independent": "67.5"
+    },
+    {
+      "figure": "ar scenario reverse dpc0114 ZAF 2025->2028",
+      "rendered": "1",
+      "independent": "1.000"
+    },
+    {
+      "figure": "ar scenario forward dpc0116 ZAF 2025->2028",
+      "rendered": "67.5",
+      "independent": "67.5"
+    },
+    {
+      "figure": "ar scenario reverse dpc0116 ZAF 2025->2028",
+      "rendered": "1",
+      "independent": "1.000"
+    },
+    {
+      "figure": "ar scenario forward dpc0117 ZAF 2025->2028",
+      "rendered": "73.5",
+      "independent": "73.5"
+    },
+    {
+      "figure": "ar scenario reverse dpc0117 ZAF 2025->2028",
+      "rendered": "1",
+      "independent": "1.000"
+    },
+    {
+      "figure": "ar scenario forward dpc0118 ZAF 2025->2028",
+      "rendered": "66.5",
+      "independent": "66.5"
+    },
+    {
+      "figure": "ar scenario reverse dpc0118 ZAF 2025->2028",
+      "rendered": "1",
+      "independent": "1.000"
+    },
+    {
+      "figure": "ar scenario forward dpc9011 EGY 2023->2026",
+      "rendered": "61.764708",
+      "independent": "61.764707695068665"
+    },
+    {
+      "figure": "ar scenario reverse dpc9011 EGY 2023->2026",
+      "rendered": "1.000097",
+      "independent": "1.000097434977111666666666667"
+    },
+    {
+      "figure": "ar scenario forward hss0899 ZAF 2023->2026",
+      "rendered": "10.409668",
+      "independent": "10.409667970000001"
+    },
+    {
+      "figure": "ar scenario reverse hss0899 ZAF 2023->2026",
+      "rendered": "1.000111",
+      "independent": "1.000110676666666333333333333"
+    },
+    {
+      "figure": "ar scenario forward jmpw001 ZAF 2024->2027",
+      "rendered": "69.507564",
+      "independent": "69.50756387556561"
+    },
+    {
+      "figure": "ar scenario reverse jmpw001 ZAF 2024->2027",
+      "rendered": "1.000145",
+      "independent": "1.000145374811463333333333333"
+    },
+    {
+      "figure": "ar scenario forward mch6201 ZAF 2024->2027",
+      "rendered": "13.940444",
+      "independent": "13.940443898"
+    },
+    {
+      "figure": "ar scenario reverse mch6201 ZAF 2024->2027",
+      "rendered": "0.999852",
+      "independent": "0.999852034"
+    },
+    {
+      "figure": "ar scenario forward mch6203 ZAF 2023->2026",
+      "rendered": "116.066543",
+      "independent": "116.0665428"
+    },
+    {
+      "figure": "ar scenario reverse mch6203 ZAF 2023->2026",
+      "rendered": "-0.999848",
+      "independent": "-0.9998476"
+    },
+    {
+      "figure": "ar analysis 001 change dpc9011 ['EGY', 2019, 2023]",
+      "rendered": "-0.758744",
+      "independent": "-0.758744333172775"
+    },
+    {
+      "figure": "ar analysis 002 change dpc9011 ['MAR', 2019, 2023]",
+      "rendered": "0.072818",
+      "independent": "0.07281822867752"
+    },
+    {
+      "figure": "ar analysis 003 change dpc9011 ['SDN', 2019, 2023]",
+      "rendered": "-0.644447",
+      "independent": "-0.64444670622806"
+    },
+    {
+      "figure": "ar analysis 004 break dpc9011 ['EGY', 2019, 2020]",
+      "rendered": "-1.558463",
+      "independent": "-1.55846319330580"
+    },
+    {
+      "figure": "ar analysis 005 peer dpc9011 ['EGY', 'MAR', 2023]",
+      "rendered": "-2.724624",
+      "independent": "-2.724624456706605"
+    },
+    {
+      "figure": "ar analysis 006 peer dpc9011 ['EGY', 'ZAF', 2023]",
+      "rendered": "3.68849",
+      "independent": "3.688490249406625"
+    },
+    {
+      "figure": "ar analysis 007 peer dpc9011 ['EGY', 'SDN', 2023]",
+      "rendered": "1.043921",
+      "independent": "1.043920707474615"
+    },
+    {
+      "figure": "ar analysis 008 change dpc9011 ['EGY', 2000, 2023]",
+      "rendered": "2.110792",
+      "independent": "2.110791510487285"
+    },
+    {
+      "figure": "ar analysis 009 change dpc0112 ['ZAF', 2019, 2025]",
+      "rendered": "-20",
+      "independent": "-20.0"
+    },
+    {
+      "figure": "ar analysis 010 change dpc0112 ['SSD', 2019, 2025]",
+      "rendered": "8",
+      "independent": "8.0"
+    },
+    {
+      "figure": "ar analysis 011 change dpc0112 ['ETH', 2019, 2025]",
+      "rendered": "9",
+      "independent": "9.0"
+    },
+    {
+      "figure": "ar analysis 012 change dpc0112 ['DZA', 2019, 2025]",
+      "rendered": "4",
+      "independent": "4.0"
+    },
+    {
+      "figure": "ar analysis 013 break dpc0112 ['ZAF', 2008, 2009]",
+      "rendered": "-12",
+      "independent": "-12.0"
+    },
+    {
+      "figure": "ar analysis 014 break dpc0112 ['SSD', 2012, 2013]",
+      "rendered": "-9",
+      "independent": "-9.0"
+    },
+    {
+      "figure": "ar analysis 015 peer dpc0112 ['ZAF', 'SSD', 2025]",
+      "rendered": "-9",
+      "independent": "-9.0"
+    },
+    {
+      "figure": "ar analysis 016 peer dpc0112 ['ZAF', 'ETH', 2025]",
+      "rendered": "-17",
+      "independent": "-17.0"
+    },
+    {
+      "figure": "ar analysis 017 median dpc0112 ['ZAF', 2025]",
+      "rendered": "-23",
+      "independent": "-23.0"
+    },
+    {
+      "figure": "ar analysis 018 range dpc0112 [2025]",
+      "rendered": "40",
+      "independent": "40.0"
+    },
+    {
+      "figure": "ar analysis 019 panel dpc0112 [2015, 2025, False]",
+      "rendered": "40.425532",
+      "independent": "40.42553191489361702127659574"
+    },
+    {
+      "figure": "ar analysis 020 panel dpc0112 [2019, 2025, False]",
+      "rendered": "42.553191",
+      "independent": "42.55319148936170212765957447"
+    },
+    {
+      "figure": "ar analysis 021 panel dpc0112 [2021, 2025, False]",
+      "rendered": "57.446809",
+      "independent": "57.44680851063829787234042553"
+    },
+    {
+      "figure": "ar analysis 022 change dpc0118 ['ZAF', 2019, 2025]",
+      "rendered": "-20",
+      "independent": "-20.0"
+    },
+    {
+      "figure": "ar analysis 023 change dpc0118 ['SSD', 2019, 2025]",
+      "rendered": "12",
+      "independent": "12.0"
+    },
+    {
+      "figure": "ar analysis 024 change dpc0118 ['ETH', 2019, 2025]",
+      "rendered": "11",
+      "independent": "11.0"
+    },
+    {
+      "figure": "ar analysis 025 change dpc0118 ['DZA', 2019, 2025]",
+      "rendered": "6",
+      "independent": "6.0"
+    },
+    {
+      "figure": "ar analysis 026 break dpc0118 ['ZAF', 2012, 2013]",
+      "rendered": "10",
+      "independent": "10.0"
+    },
+    {
+      "figure": "ar analysis 027 break dpc0118 ['SSD', 2012, 2013]",
+      "rendered": "-10",
+      "independent": "-10.0"
+    },
+    {
+      "figure": "ar analysis 028 peer dpc0118 ['ZAF', 'SSD', 2025]",
+      "rendered": "-8",
+      "independent": "-8.0"
+    },
+    {
+      "figure": "ar analysis 029 peer dpc0118 ['ZAF', 'ETH', 2025]",
+      "rendered": "-16",
+      "independent": "-16.0"
+    },
+    {
+      "figure": "ar analysis 030 median dpc0118 ['ZAF', 2025]",
+      "rendered": "-19",
+      "independent": "-19.0"
+    },
+    {
+      "figure": "ar analysis 031 range dpc0118 [2025]",
+      "rendered": "53",
+      "independent": "53.0"
+    },
+    {
+      "figure": "ar analysis 032 panel dpc0118 [2015, 2025, False]",
+      "rendered": "53.191489",
+      "independent": "53.19148936170212765957446809"
+    },
+    {
+      "figure": "ar analysis 033 panel dpc0118 [2019, 2025, False]",
+      "rendered": "40.425532",
+      "independent": "40.42553191489361702127659574"
+    },
+    {
+      "figure": "ar analysis 034 panel dpc0118 [2021, 2025, False]",
+      "rendered": "59.574468",
+      "independent": "59.57446808510638297872340426"
+    },
+    {
+      "figure": "ar analysis 035 change dpc0114 ['ZAF', 2019, 2025]",
+      "rendered": "-18",
+      "independent": "-18.0"
+    },
+    {
+      "figure": "ar analysis 036 change dpc0114 ['SSD', 2019, 2025]",
+      "rendered": "6",
+      "independent": "6.0"
+    },
+    {
+      "figure": "ar analysis 037 change dpc0114 ['ETH', 2019, 2025]",
+      "rendered": "11",
+      "independent": "11.0"
+    },
+    {
+      "figure": "ar analysis 038 change dpc0114 ['DZA', 2019, 2025]",
+      "rendered": "-1",
+      "independent": "-1.0"
+    },
+    {
+      "figure": "ar analysis 039 break dpc0114 ['ZAF', 2018, 2019]",
+      "rendered": "14",
+      "independent": "14.0"
+    },
+    {
+      "figure": "ar analysis 040 break dpc0114 ['SSD', 2016, 2017]",
+      "rendered": "13",
+      "independent": "13.0"
+    },
+    {
+      "figure": "ar analysis 041 peer dpc0114 ['ZAF', 'SSD', 2025]",
+      "rendered": "-6",
+      "independent": "-6.0"
+    },
+    {
+      "figure": "ar analysis 042 peer dpc0114 ['ZAF', 'ETH', 2025]",
+      "rendered": "-13",
+      "independent": "-13.0"
+    },
+    {
+      "figure": "ar analysis 043 median dpc0114 ['ZAF', 2025]",
+      "rendered": "-23",
+      "independent": "-23.0"
+    },
+    {
+      "figure": "ar analysis 044 range dpc0114 [2025]",
+      "rendered": "36",
+      "independent": "36.0"
+    },
+    {
+      "figure": "ar analysis 045 panel dpc0114 [2015, 2025, False]",
+      "rendered": "51.06383",
+      "independent": "51.06382978723404255319148936"
+    },
+    {
+      "figure": "ar analysis 046 panel dpc0114 [2019, 2025, False]",
+      "rendered": "36.170213",
+      "independent": "36.17021276595744680851063830"
+    },
+    {
+      "figure": "ar analysis 047 panel dpc0114 [2021, 2025, False]",
+      "rendered": "55.319149",
+      "independent": "55.31914893617021276595744681"
+    },
+    {
+      "figure": "ar analysis 048 change dpc0116 ['ZAF', 2019, 2025]",
+      "rendered": "-17",
+      "independent": "-17.0"
+    },
+    {
+      "figure": "ar analysis 049 change dpc0116 ['SSD', 2019, 2025]",
+      "rendered": "7",
+      "independent": "7.0"
+    },
+    {
+      "figure": "ar analysis 050 change dpc0116 ['ETH', 2019, 2025]",
+      "rendered": "12",
+      "independent": "12.0"
+    },
+    {
+      "figure": "ar analysis 051 change dpc0116 ['DZA', 2019, 2025]",
+      "rendered": "16",
+      "independent": "16.0"
+    },
+    {
+      "figure": "ar analysis 052 break dpc0116 ['ZAF', 2024, 2025]",
+      "rendered": "-10",
+      "independent": "-10.0"
+    },
+    {
+      "figure": "ar analysis 053 break dpc0116 ['SSD', 2020, 2021]",
+      "rendered": "5",
+      "independent": "5.0"
+    },
+    {
+      "figure": "ar analysis 054 peer dpc0116 ['ZAF', 'SSD', 2025]",
+      "rendered": "-6",
+      "independent": "-6.0"
+    },
+    {
+      "figure": "ar analysis 055 peer dpc0116 ['ZAF', 'ETH', 2025]",
+      "rendered": "-11",
+      "independent": "-11.0"
+    },
+    {
+      "figure": "ar analysis 056 median dpc0116 ['ZAF', 2025]",
+      "rendered": "-16",
+      "independent": "-16.0"
+    },
+    {
+      "figure": "ar analysis 057 range dpc0116 [2025]",
+      "rendered": "54",
+      "independent": "54.0"
+    },
+    {
+      "figure": "ar analysis 058 panel dpc0116 [2015, 2025, False]",
+      "rendered": "46.808511",
+      "independent": "46.80851063829787234042553191"
+    },
+    {
+      "figure": "ar analysis 059 panel dpc0116 [2019, 2025, False]",
+      "rendered": "40.425532",
+      "independent": "40.42553191489361702127659574"
+    },
+    {
+      "figure": "ar analysis 060 panel dpc0116 [2021, 2025, False]",
+      "rendered": "57.446809",
+      "independent": "57.44680851063829787234042553"
+    },
+    {
+      "figure": "ar analysis 061 change dpc0117 ['ZAF', 2019, 2025]",
+      "rendered": "-7",
+      "independent": "-7.0"
+    },
+    {
+      "figure": "ar analysis 062 change dpc0117 ['SSD', 2025, 2025]",
+      "rendered": "0",
+      "independent": "0.0"
+    },
+    {
+      "figure": "ar analysis 063 change dpc0117 ['ETH', 2019, 2025]",
+      "rendered": "25",
+      "independent": "25.0"
+    },
+    {
+      "figure": "ar analysis 064 change dpc0117 ['DZA', 2019, 2025]",
+      "rendered": "16",
+      "independent": "16.0"
+    },
+    {
+      "figure": "ar analysis 065 break dpc0117 ['ZAF', 2024, 2025]",
+      "rendered": "-10",
+      "independent": "-10.0"
+    },
+    {
+      "figure": "ar analysis 066 peer dpc0117 ['ZAF', 'SSD', 2025]",
+      "rendered": "65",
+      "independent": "65.0"
+    },
+    {
+      "figure": "ar analysis 067 peer dpc0117 ['ZAF', 'ETH', 2025]",
+      "rendered": "0",
+      "independent": "0.0"
+    },
+    {
+      "figure": "ar analysis 068 median dpc0117 ['ZAF', 2025]",
+      "rendered": "4",
+      "independent": "4.0"
+    },
+    {
+      "figure": "ar analysis 069 range dpc0117 [2025]",
+      "rendered": "90",
+      "independent": "90.0"
+    },
+    {
+      "figure": "ar analysis 070 panel dpc0117 [2015, 2025, False]",
+      "rendered": "73.913043",
+      "independent": "73.91304347826086956521739130"
+    },
+    {
+      "figure": "ar analysis 071 panel dpc0117 [2019, 2025, False]",
+      "rendered": "68.75",
+      "independent": "68.75"
+    },
+    {
+      "figure": "ar analysis 072 panel dpc0117 [2021, 2025, False]",
+      "rendered": "81.081081",
+      "independent": "81.08108108108108108108108108"
+    },
+    {
+      "figure": "ar analysis 073 change dpc9011 ['ZAF', 2019, 2023]",
+      "rendered": "0.037723",
+      "independent": "0.03772315951962"
+    },
+    {
+      "figure": "ar analysis 074 break dpc9011 ['MAR', 2019, 2020]",
+      "rendered": "-1.159746",
+      "independent": "-1.159745986131644"
+    },
+    {
+      "figure": "ar analysis 075 median dpc9011 ['EGY', 2023]",
+      "rendered": "4.845701",
+      "independent": "4.845701374499905"
+    },
+    {
+      "figure": "ar analysis 076 range dpc9011 [2023]",
+      "rendered": "19.377556",
+      "independent": "19.37755552891523"
+    },
+    {
+      "figure": "ar analysis 077 panel dpc9011 [2015, 2023, False]",
+      "rendered": "91.489362",
+      "independent": "91.48936170212765957446808511"
+    },
+    {
+      "figure": "ar analysis 078 panel dpc9011 [2019, 2023, False]",
+      "rendered": "70.212766",
+      "independent": "70.21276595744680851063829787"
+    },
+    {
+      "figure": "ar analysis 079 panel dpc9011 [2021, 2023, False]",
+      "rendered": "100",
+      "independent": "100"
+    },
+    {
+      "figure": "ar analysis 080 change mch6201 ['ZAF', 2019, 2024]",
+      "rendered": "0.973507",
+      "independent": "0.973506684"
+    },
+    {
+      "figure": "ar analysis 081 change mch6201 ['SSD', 2019, 2024]",
+      "rendered": "0.010648",
+      "independent": "0.010648482"
+    },
+    {
+      "figure": "ar analysis 082 change mch6201 ['ETH', 2019, 2024]",
+      "rendered": "-3.486442",
+      "independent": "-3.486441781"
+    },
+    {
+      "figure": "ar analysis 083 change mch6201 ['DZA', 2019, 2024]",
+      "rendered": "-0.892046",
+      "independent": "-0.892045606"
+    },
+    {
+      "figure": "ar analysis 084 break mch6201 ['ZAF', 2000, 2001]",
+      "rendered": "-0.509633",
+      "independent": "-0.509632711"
+    },
+    {
+      "figure": "ar analysis 085 break mch6201 ['SSD', 2017, 2018]",
+      "rendered": "-2.633805",
+      "independent": "-2.633805458"
+    },
+    {
+      "figure": "ar analysis 086 peer mch6201 ['ZAF', 'SSD', 2024]",
+      "rendered": "-27.025329",
+      "independent": "-27.025329308"
+    },
+    {
+      "figure": "ar analysis 087 peer mch6201 ['ZAF', 'ETH', 2024]",
+      "rendered": "-12.791067",
+      "independent": "-12.791066786"
+    },
+    {
+      "figure": "ar analysis 088 median mch6201 ['ZAF', 2024]",
+      "rendered": "-10.510966",
+      "independent": "-10.510965800"
+    },
+    {
+      "figure": "ar analysis 089 range mch6201 [2024]",
+      "rendered": "33.061779",
+      "independent": "33.061778785"
+    },
+    {
+      "figure": "ar analysis 090 panel mch6201 [2015, 2024, True]",
+      "rendered": "91.489362",
+      "independent": "91.48936170212765957446808511"
+    },
+    {
+      "figure": "ar analysis 091 panel mch6201 [2019, 2024, True]",
+      "rendered": "91.489362",
+      "independent": "91.48936170212765957446808511"
+    },
+    {
+      "figure": "ar analysis 092 panel mch6201 [2021, 2024, True]",
+      "rendered": "95.744681",
+      "independent": "95.74468085106382978723404255"
+    },
+    {
+      "figure": "ar analysis 093 change mch6203 ['ZAF', 2019, 2023]",
+      "rendered": "-1.88584",
+      "independent": "-1.8858401"
+    },
+    {
+      "figure": "ar analysis 094 change mch6203 ['SSD', 2019, 2023]",
+      "rendered": "-53.031056",
+      "independent": "-53.0310562"
+    },
+    {
+      "figure": "ar analysis 095 change mch6203 ['ETH', 2019, 2023]",
+      "rendered": "-73.858182",
+      "independent": "-73.8581818"
+    },
+    {
+      "figure": "ar analysis 096 change mch6203 ['DZA', 2019, 2023]",
+      "rendered": "-10.688802",
+      "independent": "-10.68880246"
+    },
+    {
+      "figure": "ar analysis 097 break mch6203 ['ZAF', 2020, 2021]",
+      "rendered": "72.882484",
+      "independent": "72.8824838"
+    },
+    {
+      "figure": "ar analysis 098 break mch6203 ['SSD', 2017, 2018]",
+      "rendered": "-748.681477",
+      "independent": "-748.6814774"
+    },
+    {
+      "figure": "ar analysis 099 peer mch6203 ['ZAF', 'SSD', 2023]",
+      "rendered": "-574.253752",
+      "independent": "-574.2537520"
+    },
+    {
+      "figure": "ar analysis 100 peer mch6203 ['ZAF', 'ETH', 2023]",
+      "rendered": "-77.370309",
+      "independent": "-77.3703092"
+    },
+    {
+      "figure": "ar analysis 101 median mch6203 ['ZAF', 2023]",
+      "rendered": "-140.658857",
+      "independent": "-140.6588569"
+    },
+    {
+      "figure": "ar analysis 102 range mch6203 [2023]",
+      "rendered": "952.790936",
+      "independent": "952.79093638"
+    },
+    {
+      "figure": "ar analysis 103 panel mch6203 [2015, 2023, True]",
+      "rendered": "95.744681",
+      "independent": "95.74468085106382978723404255"
+    },
+    {
+      "figure": "ar analysis 104 panel mch6203 [2019, 2023, True]",
+      "rendered": "91.489362",
+      "independent": "91.48936170212765957446808511"
+    },
+    {
+      "figure": "ar analysis 105 panel mch6203 [2021, 2023, True]",
+      "rendered": "97.87234",
+      "independent": "97.87234042553191489361702128"
+    },
+    {
+      "figure": "ar analysis 106 change dpc0099 ['ZAF', 2019, 2024]",
+      "rendered": "-0.694226",
+      "independent": "-0.694226277"
+    },
+    {
+      "figure": "ar analysis 107 change dpc0099 ['SSD', 2019, 2024]",
+      "rendered": "-31.854711",
+      "independent": "-31.8547110"
+    },
+    {
+      "figure": "ar analysis 108 change dpc0099 ['ETH', 2019, 2024]",
+      "rendered": "104.884538",
+      "independent": "104.88453848"
+    },
+    {
+      "figure": "ar analysis 109 change dpc0099 ['DZA', 2019, 2024]",
+      "rendered": "0",
+      "independent": "0.0"
+    },
+    {
+      "figure": "ar analysis 110 break dpc0099 ['ZAF', 2016, 2017]",
+      "rendered": "3.301742",
+      "independent": "3.301741866"
+    },
+    {
+      "figure": "ar analysis 111 break dpc0099 ['SSD', 2006, 2007]",
+      "rendered": "-17.959848",
+      "independent": "-17.9598476"
+    },
+    {
+      "figure": "ar analysis 112 peer dpc0099 ['ZAF', 'SSD', 2024]",
+      "rendered": "-253.963318",
+      "independent": "-253.963318333"
+    },
+    {
+      "figure": "ar analysis 113 peer dpc0099 ['ZAF', 'ETH', 2024]",
+      "rendered": "-138.380194",
+      "independent": "-138.380193933"
+    },
+    {
+      "figure": "ar analysis 114 median dpc0099 ['ZAF', 2024]",
+      "rendered": "-213.464687",
+      "independent": "-213.464687333"
+    },
+    {
+      "figure": "ar analysis 115 range dpc0099 [2024]",
+      "rendered": "354.253113",
+      "independent": "354.253113"
+    },
+    {
+      "figure": "ar analysis 116 panel dpc0099 [2015, 2024, True]",
+      "rendered": "61.363636",
+      "independent": "61.36363636363636363636363636"
+    },
+    {
+      "figure": "ar analysis 117 panel dpc0099 [2019, 2024, True]",
+      "rendered": "52.272727",
+      "independent": "52.27272727272727272727272727"
+    },
+    {
+      "figure": "ar analysis 118 panel dpc0099 [2021, 2024, True]",
+      "rendered": "63.636364",
+      "independent": "63.63636363636363636363636364"
+    },
+    {
+      "figure": "ar analysis 119 change dpc0100 ['ZAF', 2019, 2024]",
+      "rendered": "-9,194",
+      "independent": "-9194.0"
+    },
+    {
+      "figure": "ar analysis 120 change dpc0100 ['SSD', 2019, 2024]",
+      "rendered": "1,643,563",
+      "independent": "1643563.0"
+    },
+    {
+      "figure": "ar analysis 121 change dpc0100 ['ETH', 2019, 2024]",
+      "rendered": "3,418,147",
+      "independent": "3418147.0"
+    },
+    {
+      "figure": "ar analysis 122 change dpc0100 ['DZA', 2019, 2024]",
+      "rendered": "2,093",
+      "independent": "2093.0"
+    },
+    {
+      "figure": "ar analysis 123 break dpc0100 ['ZAF', 2016, 2017]",
+      "rendered": "25,292",
+      "independent": "25292.0"
+    },
+    {
+      "figure": "ar analysis 124 break dpc0100 ['SSD', 2018, 2019]",
+      "rendered": "1,804,899",
+      "independent": "1804899.0"
+    },
+    {
+      "figure": "ar analysis 125 peer dpc0100 ['ZAF', 'SSD', 2024]",
+      "rendered": "-3,542,666",
+      "independent": "-3542666.0"
+    },
+    {
+      "figure": "ar analysis 126 peer dpc0100 ['ZAF', 'ETH', 2024]",
+      "rendered": "-4,318,003",
+      "independent": "-4318003.0"
+    },
+    {
+      "figure": "ar analysis 127 median dpc0100 ['ZAF', 2024]",
+      "rendered": "-2,218,800",
+      "independent": "-2218800.0"
+    },
+    {
+      "figure": "ar analysis 128 range dpc0100 [2024]",
+      "rendered": "29,825,816",
+      "independent": "29825816.0"
+    },
+    {
+      "figure": "ar analysis 129 panel dpc0100 [2015, 2024, False]",
+      "rendered": "77.272727",
+      "independent": "77.27272727272727272727272727"
+    },
+    {
+      "figure": "ar analysis 130 panel dpc0100 [2019, 2024, False]",
+      "rendered": "68.181818",
+      "independent": "68.18181818181818181818181818"
+    },
+    {
+      "figure": "ar analysis 131 panel dpc0100 [2021, 2024, False]",
+      "rendered": "66.666667",
+      "independent": "66.66666666666666666666666667"
+    },
+    {
+      "figure": "ar analysis 132 change hss0899 ['ZAF', 2019, 2023]",
+      "rendered": "0.663139",
+      "independent": "0.663139340000001"
+    },
+    {
+      "figure": "ar analysis 133 change hss0899 ['SSD', 2019, 2023]",
+      "rendered": "2.544322",
+      "independent": "2.544322010000006"
+    },
+    {
+      "figure": "ar analysis 134 change hss0899 ['ETH', 2019, 2023]",
+      "rendered": "-0.439768",
+      "independent": "-0.4397678300000010"
+    },
+    {
+      "figure": "ar analysis 135 change hss0899 ['DZA', 2019, 2023]",
+      "rendered": "-1.066496",
+      "independent": "-1.066495899999999"
+    },
+    {
+      "figure": "ar analysis 136 break hss0899 ['ZAF', 2019, 2020]",
+      "rendered": "0.775212",
+      "independent": "0.775212280000002"
+    },
+    {
+      "figure": "ar analysis 137 break hss0899 ['SSD', 2017, 2018]",
+      "rendered": "-10.41783",
+      "independent": "-10.41783047"
+    },
+    {
+      "figure": "ar analysis 138 peer hss0899 ['ZAF', 'SSD', 2023]",
+      "rendered": "-2.700355",
+      "independent": "-2.700354570000002"
+    },
+    {
+      "figure": "ar analysis 139 peer hss0899 ['ZAF', 'ETH', 2023]",
+      "rendered": "6.106565",
+      "independent": "6.1065645200000014"
+    },
+    {
+      "figure": "ar analysis 140 median hss0899 ['ZAF', 2023]",
+      "rendered": "4.427287",
+      "independent": "4.427287100000001"
+    },
+    {
+      "figure": "ar analysis 141 range hss0899 [2023]",
+      "rendered": "10.45882",
+      "independent": "10.4588201100000005"
+    },
+    {
+      "figure": "ar analysis 142 panel hss0899 [2015, 2023, False]",
+      "rendered": "54.347826",
+      "independent": "54.34782608695652173913043478"
+    },
+    {
+      "figure": "ar analysis 143 panel hss0899 [2019, 2023, False]",
+      "rendered": "63.829787",
+      "independent": "63.82978723404255319148936170"
+    },
+    {
+      "figure": "ar analysis 144 panel hss0899 [2021, 2023, False]",
+      "rendered": "38.297872",
+      "independent": "38.29787234042553191489361702"
+    },
+    {
+      "figure": "ar analysis 145 change jmpw001 ['ZAF', 2019, 2024]",
+      "rendered": "-1.722213",
+      "independent": "-1.72221311550514"
+    },
+    {
+      "figure": "ar analysis 146 change jmpw001 ['ETH', 2019, 2024]",
+      "rendered": "2.021429",
+      "independent": "2.02142882432898"
+    },
+    {
+      "figure": "ar analysis 147 change jmpw001 ['DZA', 2019, 2024]",
+      "rendered": "-3.189612",
+      "independent": "-3.18961192605025"
+    },
+    {
+      "figure": "ar analysis 148 change jmpw001 ['BWA', 2019, 2024]",
+      "rendered": "-3.071917",
+      "independent": "-3.07191678460622"
+    },
+    {
+      "figure": "ar analysis 149 break jmpw001 ['ZAF', 2002, 2003]",
+      "rendered": "0.817196",
+      "independent": "0.81719554063744"
+    },
+    {
+      "figure": "ar analysis 150 break jmpw001 ['ETH', 2020, 2021]",
+      "rendered": "0.507949",
+      "independent": "0.50794913854367"
+    },
+    {
+      "figure": "ar analysis 151 peer jmpw001 ['ZAF', 'ETH', 2024]",
+      "rendered": "54.460363",
+      "independent": "54.46036295300766"
+    },
+    {
+      "figure": "ar analysis 152 peer jmpw001 ['ZAF', 'DZA', 2024]",
+      "rendered": "-1.021619",
+      "independent": "-1.02161864933076"
+    },
+    {
+      "figure": "ar analysis 153 median jmpw001 ['ZAF', 2024]",
+      "rendered": "40.639521",
+      "independent": "40.639520674236715"
+    },
+    {
+      "figure": "ar analysis 154 range jmpw001 [2024]",
+      "rendered": "62.811695",
+      "independent": "62.811694835229061"
+    },
+    {
+      "figure": "ar analysis 155 panel jmpw001 [2015, 2024, False]",
+      "rendered": "80.769231",
+      "independent": "80.76923076923076923076923077"
+    },
+    {
+      "figure": "ar analysis 156 panel jmpw001 [2019, 2024, False]",
+      "rendered": "76.923077",
+      "independent": "76.92307692307692307692307692"
+    },
+    {
+      "figure": "ar analysis 157 panel jmpw001 [2021, 2024, False]",
+      "rendered": "84.615385",
+      "independent": "84.61538461538461538461538462"
+    },
+    {
+      "figure": "ar analysis 158 dose dpc0118 ['ZAF', 2019]",
+      "rendered": "2",
+      "independent": "2.0"
+    },
+    {
+      "figure": "ar analysis 159 dose dpc0118 ['ZAF', 2022]",
+      "rendered": "2",
+      "independent": "2.0"
+    },
+    {
+      "figure": "ar analysis 160 dose dpc0118 ['ZAF', 2025]",
+      "rendered": "2",
+      "independent": "2.0"
+    },
+    {
+      "figure": "ar analysis 161 dose dpc0118 ['DZA', 2019]",
+      "rendered": "7",
+      "independent": "7.0"
+    },
+    {
+      "figure": "ar analysis 162 dose dpc0118 ['DZA', 2022]",
+      "rendered": "14",
+      "independent": "14.0"
+    },
+    {
+      "figure": "ar analysis 163 dose dpc0118 ['DZA', 2025]",
+      "rendered": "5",
+      "independent": "5.0"
+    },
+    {
+      "figure": "ar analysis 164 dose dpc0118 ['SSD', 2019]",
+      "rendered": "7",
+      "independent": "7.0"
+    },
+    {
+      "figure": "ar analysis 165 dose dpc0118 ['SSD', 2022]",
+      "rendered": "3",
+      "independent": "3.0"
+    },
+    {
+      "figure": "ar analysis 166 dose dpc0118 ['SSD', 2025]",
+      "rendered": "3",
+      "independent": "3.0"
+    },
+    {
+      "figure": "ar analysis 167 dose dpc0118 ['ETH', 2019]",
+      "rendered": "5",
+      "independent": "5.0"
+    },
+    {
+      "figure": "ar analysis 168 dose dpc0118 ['ETH', 2022]",
+      "rendered": "5",
+      "independent": "5.0"
+    },
+    {
+      "figure": "ar analysis 169 dose dpc0118 ['ETH', 2025]",
+      "rendered": "3",
+      "independent": "3.0"
+    },
+    {
+      "figure": "ar analysis 170 concentration dpc0100 [2019]",
+      "rendered": "35.396195",
+      "independent": "35.39619522784514889523929041"
+    },
+    {
+      "figure": "ar analysis 171 concentration dpc0100 [2020]",
+      "rendered": "36.914956",
+      "independent": "36.91495597829588469630868838"
+    },
+    {
+      "figure": "ar analysis 172 concentration dpc0100 [2021]",
+      "rendered": "35.373396",
+      "independent": "35.37339553696550786091948260"
+    },
+    {
+      "figure": "ar analysis 173 concentration dpc0100 [2022]",
+      "rendered": "39.107435",
+      "independent": "39.10743525232087764873187741"
+    },
+    {
+      "figure": "ar analysis 174 concentration dpc0100 [2023]",
+      "rendered": "37.489561",
+      "independent": "37.48956081792869124238626188"
+    },
+    {
+      "figure": "ar analysis 175 concentration dpc0100 [2024]",
+      "rendered": "34.582616",
+      "independent": "34.58261647354618216459511189"
+    },
+    {
+      "figure": "en overview dpc9011 EGY 2023",
+      "rendered": "60.264708",
+      "independent": "60.264707695068665"
+    },
+    {
+      "figure": "en overview dpc9011 MAR 2023",
+      "rendered": "62.989332",
+      "independent": "62.98933215177527"
+    },
+    {
+      "figure": "en overview dpc0118 ZAF 2025",
+      "rendered": "65",
+      "independent": "65.0"
+    },
+    {
+      "figure": "en series dpc9011 EGY 2000",
+      "rendered": "58.153916",
+      "independent": "58.15391618458138"
+    },
+    {
+      "figure": "en comparison dpc9011 EGY minus SDN 2021",
+      "rendered": "0.231695",
+      "independent": "0.23169495188378"
+    },
+    {
+      "figure": "en comparison dpc9011 EGY minus MAR 2023",
+      "rendered": "-2.724624",
+      "independent": "-2.724624456706605"
+    },
+    {
+      "figure": "en scenario forward dpc0099 ZAF 2024->2027",
+      "rendered": "1.614831",
+      "independent": "1.614830867"
+    },
+    {
+      "figure": "en scenario reverse dpc0099 ZAF 2024->2027",
+      "rendered": "1.000056",
+      "independent": "1.000056377666666666666666667"
+    },
+    {
+      "figure": "en scenario forward dpc0100 ZAF 2024->2027",
+      "rendered": "4,637.5",
+      "independent": "4637.5"
+    },
+    {
+      "figure": "en scenario reverse dpc0100 ZAF 2024->2027",
+      "rendered": "-1",
+      "independent": "-1.000"
+    },
+    {
+      "figure": "en scenario forward dpc0112 ZAF 2025->2028",
+      "rendered": "68.5",
+      "independent": "68.5"
+    },
+    {
+      "figure": "en scenario reverse dpc0112 ZAF 2025->2028",
+      "rendered": "1",
+      "independent": "1.000"
+    },
+    {
+      "figure": "en scenario forward dpc0114 ZAF 2025->2028",
+      "rendered": "67.5",
+      "independent": "67.5"
+    },
+    {
+      "figure": "en scenario reverse dpc0114 ZAF 2025->2028",
+      "rendered": "1",
+      "independent": "1.000"
+    },
+    {
+      "figure": "en scenario forward dpc0116 ZAF 2025->2028",
+      "rendered": "67.5",
+      "independent": "67.5"
+    },
+    {
+      "figure": "en scenario reverse dpc0116 ZAF 2025->2028",
+      "rendered": "1",
+      "independent": "1.000"
+    },
+    {
+      "figure": "en scenario forward dpc0117 ZAF 2025->2028",
+      "rendered": "73.5",
+      "independent": "73.5"
+    },
+    {
+      "figure": "en scenario reverse dpc0117 ZAF 2025->2028",
+      "rendered": "1",
+      "independent": "1.000"
+    },
+    {
+      "figure": "en scenario forward dpc0118 ZAF 2025->2028",
+      "rendered": "66.5",
+      "independent": "66.5"
+    },
+    {
+      "figure": "en scenario reverse dpc0118 ZAF 2025->2028",
+      "rendered": "1",
+      "independent": "1.000"
+    },
+    {
+      "figure": "en scenario forward dpc9011 EGY 2023->2026",
+      "rendered": "61.764708",
+      "independent": "61.764707695068665"
+    },
+    {
+      "figure": "en scenario reverse dpc9011 EGY 2023->2026",
+      "rendered": "1.000097",
+      "independent": "1.000097434977111666666666667"
+    },
+    {
+      "figure": "en scenario forward hss0899 ZAF 2023->2026",
+      "rendered": "10.409668",
+      "independent": "10.409667970000001"
+    },
+    {
+      "figure": "en scenario reverse hss0899 ZAF 2023->2026",
+      "rendered": "1.000111",
+      "independent": "1.000110676666666333333333333"
+    },
+    {
+      "figure": "en scenario forward jmpw001 ZAF 2024->2027",
+      "rendered": "69.507564",
+      "independent": "69.50756387556561"
+    },
+    {
+      "figure": "en scenario reverse jmpw001 ZAF 2024->2027",
+      "rendered": "1.000145",
+      "independent": "1.000145374811463333333333333"
+    },
+    {
+      "figure": "en scenario forward mch6201 ZAF 2024->2027",
+      "rendered": "13.940444",
+      "independent": "13.940443898"
+    },
+    {
+      "figure": "en scenario reverse mch6201 ZAF 2024->2027",
+      "rendered": "0.999852",
+      "independent": "0.999852034"
+    },
+    {
+      "figure": "en scenario forward mch6203 ZAF 2023->2026",
+      "rendered": "116.066543",
+      "independent": "116.0665428"
+    },
+    {
+      "figure": "en scenario reverse mch6203 ZAF 2023->2026",
+      "rendered": "-0.999848",
+      "independent": "-0.9998476"
+    },
+    {
+      "figure": "en analysis 001 change dpc9011 ['EGY', 2019, 2023]",
+      "rendered": "-0.758744",
+      "independent": "-0.758744333172775"
+    },
+    {
+      "figure": "en analysis 002 change dpc9011 ['MAR', 2019, 2023]",
+      "rendered": "0.072818",
+      "independent": "0.07281822867752"
+    },
+    {
+      "figure": "en analysis 003 change dpc9011 ['SDN', 2019, 2023]",
+      "rendered": "-0.644447",
+      "independent": "-0.64444670622806"
+    },
+    {
+      "figure": "en analysis 004 break dpc9011 ['EGY', 2019, 2020]",
+      "rendered": "-1.558463",
+      "independent": "-1.55846319330580"
+    },
+    {
+      "figure": "en analysis 005 peer dpc9011 ['EGY', 'MAR', 2023]",
+      "rendered": "-2.724624",
+      "independent": "-2.724624456706605"
+    },
+    {
+      "figure": "en analysis 006 peer dpc9011 ['EGY', 'ZAF', 2023]",
+      "rendered": "3.68849",
+      "independent": "3.688490249406625"
+    },
+    {
+      "figure": "en analysis 007 peer dpc9011 ['EGY', 'SDN', 2023]",
+      "rendered": "1.043921",
+      "independent": "1.043920707474615"
+    },
+    {
+      "figure": "en analysis 008 change dpc9011 ['EGY', 2000, 2023]",
+      "rendered": "2.110792",
+      "independent": "2.110791510487285"
+    },
+    {
+      "figure": "en analysis 009 change dpc0112 ['ZAF', 2019, 2025]",
+      "rendered": "-20",
+      "independent": "-20.0"
+    },
+    {
+      "figure": "en analysis 010 change dpc0112 ['SSD', 2019, 2025]",
+      "rendered": "8",
+      "independent": "8.0"
+    },
+    {
+      "figure": "en analysis 011 change dpc0112 ['ETH', 2019, 2025]",
+      "rendered": "9",
+      "independent": "9.0"
+    },
+    {
+      "figure": "en analysis 012 change dpc0112 ['DZA', 2019, 2025]",
+      "rendered": "4",
+      "independent": "4.0"
+    },
+    {
+      "figure": "en analysis 013 break dpc0112 ['ZAF', 2008, 2009]",
+      "rendered": "-12",
+      "independent": "-12.0"
+    },
+    {
+      "figure": "en analysis 014 break dpc0112 ['SSD', 2012, 2013]",
+      "rendered": "-9",
+      "independent": "-9.0"
+    },
+    {
+      "figure": "en analysis 015 peer dpc0112 ['ZAF', 'SSD', 2025]",
+      "rendered": "-9",
+      "independent": "-9.0"
+    },
+    {
+      "figure": "en analysis 016 peer dpc0112 ['ZAF', 'ETH', 2025]",
+      "rendered": "-17",
+      "independent": "-17.0"
+    },
+    {
+      "figure": "en analysis 017 median dpc0112 ['ZAF', 2025]",
+      "rendered": "-23",
+      "independent": "-23.0"
+    },
+    {
+      "figure": "en analysis 018 range dpc0112 [2025]",
+      "rendered": "40",
+      "independent": "40.0"
+    },
+    {
+      "figure": "en analysis 019 panel dpc0112 [2015, 2025, False]",
+      "rendered": "40.425532",
+      "independent": "40.42553191489361702127659574"
+    },
+    {
+      "figure": "en analysis 020 panel dpc0112 [2019, 2025, False]",
+      "rendered": "42.553191",
+      "independent": "42.55319148936170212765957447"
+    },
+    {
+      "figure": "en analysis 021 panel dpc0112 [2021, 2025, False]",
+      "rendered": "57.446809",
+      "independent": "57.44680851063829787234042553"
+    },
+    {
+      "figure": "en analysis 022 change dpc0118 ['ZAF', 2019, 2025]",
+      "rendered": "-20",
+      "independent": "-20.0"
+    },
+    {
+      "figure": "en analysis 023 change dpc0118 ['SSD', 2019, 2025]",
+      "rendered": "12",
+      "independent": "12.0"
+    },
+    {
+      "figure": "en analysis 024 change dpc0118 ['ETH', 2019, 2025]",
+      "rendered": "11",
+      "independent": "11.0"
+    },
+    {
+      "figure": "en analysis 025 change dpc0118 ['DZA', 2019, 2025]",
+      "rendered": "6",
+      "independent": "6.0"
+    },
+    {
+      "figure": "en analysis 026 break dpc0118 ['ZAF', 2012, 2013]",
+      "rendered": "10",
+      "independent": "10.0"
+    },
+    {
+      "figure": "en analysis 027 break dpc0118 ['SSD', 2012, 2013]",
+      "rendered": "-10",
+      "independent": "-10.0"
+    },
+    {
+      "figure": "en analysis 028 peer dpc0118 ['ZAF', 'SSD', 2025]",
+      "rendered": "-8",
+      "independent": "-8.0"
+    },
+    {
+      "figure": "en analysis 029 peer dpc0118 ['ZAF', 'ETH', 2025]",
+      "rendered": "-16",
+      "independent": "-16.0"
+    },
+    {
+      "figure": "en analysis 030 median dpc0118 ['ZAF', 2025]",
+      "rendered": "-19",
+      "independent": "-19.0"
+    },
+    {
+      "figure": "en analysis 031 range dpc0118 [2025]",
+      "rendered": "53",
+      "independent": "53.0"
+    },
+    {
+      "figure": "en analysis 032 panel dpc0118 [2015, 2025, False]",
+      "rendered": "53.191489",
+      "independent": "53.19148936170212765957446809"
+    },
+    {
+      "figure": "en analysis 033 panel dpc0118 [2019, 2025, False]",
+      "rendered": "40.425532",
+      "independent": "40.42553191489361702127659574"
+    },
+    {
+      "figure": "en analysis 034 panel dpc0118 [2021, 2025, False]",
+      "rendered": "59.574468",
+      "independent": "59.57446808510638297872340426"
+    },
+    {
+      "figure": "en analysis 035 change dpc0114 ['ZAF', 2019, 2025]",
+      "rendered": "-18",
+      "independent": "-18.0"
+    },
+    {
+      "figure": "en analysis 036 change dpc0114 ['SSD', 2019, 2025]",
+      "rendered": "6",
+      "independent": "6.0"
+    },
+    {
+      "figure": "en analysis 037 change dpc0114 ['ETH', 2019, 2025]",
+      "rendered": "11",
+      "independent": "11.0"
+    },
+    {
+      "figure": "en analysis 038 change dpc0114 ['DZA', 2019, 2025]",
+      "rendered": "-1",
+      "independent": "-1.0"
+    },
+    {
+      "figure": "en analysis 039 break dpc0114 ['ZAF', 2018, 2019]",
+      "rendered": "14",
+      "independent": "14.0"
+    },
+    {
+      "figure": "en analysis 040 break dpc0114 ['SSD', 2016, 2017]",
+      "rendered": "13",
+      "independent": "13.0"
+    },
+    {
+      "figure": "en analysis 041 peer dpc0114 ['ZAF', 'SSD', 2025]",
+      "rendered": "-6",
+      "independent": "-6.0"
+    },
+    {
+      "figure": "en analysis 042 peer dpc0114 ['ZAF', 'ETH', 2025]",
+      "rendered": "-13",
+      "independent": "-13.0"
+    },
+    {
+      "figure": "en analysis 043 median dpc0114 ['ZAF', 2025]",
+      "rendered": "-23",
+      "independent": "-23.0"
+    },
+    {
+      "figure": "en analysis 044 range dpc0114 [2025]",
+      "rendered": "36",
+      "independent": "36.0"
+    },
+    {
+      "figure": "en analysis 045 panel dpc0114 [2015, 2025, False]",
+      "rendered": "51.06383",
+      "independent": "51.06382978723404255319148936"
+    },
+    {
+      "figure": "en analysis 046 panel dpc0114 [2019, 2025, False]",
+      "rendered": "36.170213",
+      "independent": "36.17021276595744680851063830"
+    },
+    {
+      "figure": "en analysis 047 panel dpc0114 [2021, 2025, False]",
+      "rendered": "55.319149",
+      "independent": "55.31914893617021276595744681"
+    },
+    {
+      "figure": "en analysis 048 change dpc0116 ['ZAF', 2019, 2025]",
+      "rendered": "-17",
+      "independent": "-17.0"
+    },
+    {
+      "figure": "en analysis 049 change dpc0116 ['SSD', 2019, 2025]",
+      "rendered": "7",
+      "independent": "7.0"
+    },
+    {
+      "figure": "en analysis 050 change dpc0116 ['ETH', 2019, 2025]",
+      "rendered": "12",
+      "independent": "12.0"
+    },
+    {
+      "figure": "en analysis 051 change dpc0116 ['DZA', 2019, 2025]",
+      "rendered": "16",
+      "independent": "16.0"
+    },
+    {
+      "figure": "en analysis 052 break dpc0116 ['ZAF', 2024, 2025]",
+      "rendered": "-10",
+      "independent": "-10.0"
+    },
+    {
+      "figure": "en analysis 053 break dpc0116 ['SSD', 2020, 2021]",
+      "rendered": "5",
+      "independent": "5.0"
+    },
+    {
+      "figure": "en analysis 054 peer dpc0116 ['ZAF', 'SSD', 2025]",
+      "rendered": "-6",
+      "independent": "-6.0"
+    },
+    {
+      "figure": "en analysis 055 peer dpc0116 ['ZAF', 'ETH', 2025]",
+      "rendered": "-11",
+      "independent": "-11.0"
+    },
+    {
+      "figure": "en analysis 056 median dpc0116 ['ZAF', 2025]",
+      "rendered": "-16",
+      "independent": "-16.0"
+    },
+    {
+      "figure": "en analysis 057 range dpc0116 [2025]",
+      "rendered": "54",
+      "independent": "54.0"
+    },
+    {
+      "figure": "en analysis 058 panel dpc0116 [2015, 2025, False]",
+      "rendered": "46.808511",
+      "independent": "46.80851063829787234042553191"
+    },
+    {
+      "figure": "en analysis 059 panel dpc0116 [2019, 2025, False]",
+      "rendered": "40.425532",
+      "independent": "40.42553191489361702127659574"
+    },
+    {
+      "figure": "en analysis 060 panel dpc0116 [2021, 2025, False]",
+      "rendered": "57.446809",
+      "independent": "57.44680851063829787234042553"
+    },
+    {
+      "figure": "en analysis 061 change dpc0117 ['ZAF', 2019, 2025]",
+      "rendered": "-7",
+      "independent": "-7.0"
+    },
+    {
+      "figure": "en analysis 062 change dpc0117 ['SSD', 2025, 2025]",
+      "rendered": "0",
+      "independent": "0.0"
+    },
+    {
+      "figure": "en analysis 063 change dpc0117 ['ETH', 2019, 2025]",
+      "rendered": "25",
+      "independent": "25.0"
+    },
+    {
+      "figure": "en analysis 064 change dpc0117 ['DZA', 2019, 2025]",
+      "rendered": "16",
+      "independent": "16.0"
+    },
+    {
+      "figure": "en analysis 065 break dpc0117 ['ZAF', 2024, 2025]",
+      "rendered": "-10",
+      "independent": "-10.0"
+    },
+    {
+      "figure": "en analysis 066 peer dpc0117 ['ZAF', 'SSD', 2025]",
+      "rendered": "65",
+      "independent": "65.0"
+    },
+    {
+      "figure": "en analysis 067 peer dpc0117 ['ZAF', 'ETH', 2025]",
+      "rendered": "0",
+      "independent": "0.0"
+    },
+    {
+      "figure": "en analysis 068 median dpc0117 ['ZAF', 2025]",
+      "rendered": "4",
+      "independent": "4.0"
+    },
+    {
+      "figure": "en analysis 069 range dpc0117 [2025]",
+      "rendered": "90",
+      "independent": "90.0"
+    },
+    {
+      "figure": "en analysis 070 panel dpc0117 [2015, 2025, False]",
+      "rendered": "73.913043",
+      "independent": "73.91304347826086956521739130"
+    },
+    {
+      "figure": "en analysis 071 panel dpc0117 [2019, 2025, False]",
+      "rendered": "68.75",
+      "independent": "68.75"
+    },
+    {
+      "figure": "en analysis 072 panel dpc0117 [2021, 2025, False]",
+      "rendered": "81.081081",
+      "independent": "81.08108108108108108108108108"
+    },
+    {
+      "figure": "en analysis 073 change dpc9011 ['ZAF', 2019, 2023]",
+      "rendered": "0.037723",
+      "independent": "0.03772315951962"
+    },
+    {
+      "figure": "en analysis 074 break dpc9011 ['MAR', 2019, 2020]",
+      "rendered": "-1.159746",
+      "independent": "-1.159745986131644"
+    },
+    {
+      "figure": "en analysis 075 median dpc9011 ['EGY', 2023]",
+      "rendered": "4.845701",
+      "independent": "4.845701374499905"
+    },
+    {
+      "figure": "en analysis 076 range dpc9011 [2023]",
+      "rendered": "19.377556",
+      "independent": "19.37755552891523"
+    },
+    {
+      "figure": "en analysis 077 panel dpc9011 [2015, 2023, False]",
+      "rendered": "91.489362",
+      "independent": "91.48936170212765957446808511"
+    },
+    {
+      "figure": "en analysis 078 panel dpc9011 [2019, 2023, False]",
+      "rendered": "70.212766",
+      "independent": "70.21276595744680851063829787"
+    },
+    {
+      "figure": "en analysis 079 panel dpc9011 [2021, 2023, False]",
+      "rendered": "100",
+      "independent": "100"
+    },
+    {
+      "figure": "en analysis 080 change mch6201 ['ZAF', 2019, 2024]",
+      "rendered": "0.973507",
+      "independent": "0.973506684"
+    },
+    {
+      "figure": "en analysis 081 change mch6201 ['SSD', 2019, 2024]",
+      "rendered": "0.010648",
+      "independent": "0.010648482"
+    },
+    {
+      "figure": "en analysis 082 change mch6201 ['ETH', 2019, 2024]",
+      "rendered": "-3.486442",
+      "independent": "-3.486441781"
+    },
+    {
+      "figure": "en analysis 083 change mch6201 ['DZA', 2019, 2024]",
+      "rendered": "-0.892046",
+      "independent": "-0.892045606"
+    },
+    {
+      "figure": "en analysis 084 break mch6201 ['ZAF', 2000, 2001]",
+      "rendered": "-0.509633",
+      "independent": "-0.509632711"
+    },
+    {
+      "figure": "en analysis 085 break mch6201 ['SSD', 2017, 2018]",
+      "rendered": "-2.633805",
+      "independent": "-2.633805458"
+    },
+    {
+      "figure": "en analysis 086 peer mch6201 ['ZAF', 'SSD', 2024]",
+      "rendered": "-27.025329",
+      "independent": "-27.025329308"
+    },
+    {
+      "figure": "en analysis 087 peer mch6201 ['ZAF', 'ETH', 2024]",
+      "rendered": "-12.791067",
+      "independent": "-12.791066786"
+    },
+    {
+      "figure": "en analysis 088 median mch6201 ['ZAF', 2024]",
+      "rendered": "-10.510966",
+      "independent": "-10.510965800"
+    },
+    {
+      "figure": "en analysis 089 range mch6201 [2024]",
+      "rendered": "33.061779",
+      "independent": "33.061778785"
+    },
+    {
+      "figure": "en analysis 090 panel mch6201 [2015, 2024, True]",
+      "rendered": "91.489362",
+      "independent": "91.48936170212765957446808511"
+    },
+    {
+      "figure": "en analysis 091 panel mch6201 [2019, 2024, True]",
+      "rendered": "91.489362",
+      "independent": "91.48936170212765957446808511"
+    },
+    {
+      "figure": "en analysis 092 panel mch6201 [2021, 2024, True]",
+      "rendered": "95.744681",
+      "independent": "95.74468085106382978723404255"
+    },
+    {
+      "figure": "en analysis 093 change mch6203 ['ZAF', 2019, 2023]",
+      "rendered": "-1.88584",
+      "independent": "-1.8858401"
+    },
+    {
+      "figure": "en analysis 094 change mch6203 ['SSD', 2019, 2023]",
+      "rendered": "-53.031056",
+      "independent": "-53.0310562"
+    },
+    {
+      "figure": "en analysis 095 change mch6203 ['ETH', 2019, 2023]",
+      "rendered": "-73.858182",
+      "independent": "-73.8581818"
+    },
+    {
+      "figure": "en analysis 096 change mch6203 ['DZA', 2019, 2023]",
+      "rendered": "-10.688802",
+      "independent": "-10.68880246"
+    },
+    {
+      "figure": "en analysis 097 break mch6203 ['ZAF', 2020, 2021]",
+      "rendered": "72.882484",
+      "independent": "72.8824838"
+    },
+    {
+      "figure": "en analysis 098 break mch6203 ['SSD', 2017, 2018]",
+      "rendered": "-748.681477",
+      "independent": "-748.6814774"
+    },
+    {
+      "figure": "en analysis 099 peer mch6203 ['ZAF', 'SSD', 2023]",
+      "rendered": "-574.253752",
+      "independent": "-574.2537520"
+    },
+    {
+      "figure": "en analysis 100 peer mch6203 ['ZAF', 'ETH', 2023]",
+      "rendered": "-77.370309",
+      "independent": "-77.3703092"
+    },
+    {
+      "figure": "en analysis 101 median mch6203 ['ZAF', 2023]",
+      "rendered": "-140.658857",
+      "independent": "-140.6588569"
+    },
+    {
+      "figure": "en analysis 102 range mch6203 [2023]",
+      "rendered": "952.790936",
+      "independent": "952.79093638"
+    },
+    {
+      "figure": "en analysis 103 panel mch6203 [2015, 2023, True]",
+      "rendered": "95.744681",
+      "independent": "95.74468085106382978723404255"
+    },
+    {
+      "figure": "en analysis 104 panel mch6203 [2019, 2023, True]",
+      "rendered": "91.489362",
+      "independent": "91.48936170212765957446808511"
+    },
+    {
+      "figure": "en analysis 105 panel mch6203 [2021, 2023, True]",
+      "rendered": "97.87234",
+      "independent": "97.87234042553191489361702128"
+    },
+    {
+      "figure": "en analysis 106 change dpc0099 ['ZAF', 2019, 2024]",
+      "rendered": "-0.694226",
+      "independent": "-0.694226277"
+    },
+    {
+      "figure": "en analysis 107 change dpc0099 ['SSD', 2019, 2024]",
+      "rendered": "-31.854711",
+      "independent": "-31.8547110"
+    },
+    {
+      "figure": "en analysis 108 change dpc0099 ['ETH', 2019, 2024]",
+      "rendered": "104.884538",
+      "independent": "104.88453848"
+    },
+    {
+      "figure": "en analysis 109 change dpc0099 ['DZA', 2019, 2024]",
+      "rendered": "0",
+      "independent": "0.0"
+    },
+    {
+      "figure": "en analysis 110 break dpc0099 ['ZAF', 2016, 2017]",
+      "rendered": "3.301742",
+      "independent": "3.301741866"
+    },
+    {
+      "figure": "en analysis 111 break dpc0099 ['SSD', 2006, 2007]",
+      "rendered": "-17.959848",
+      "independent": "-17.9598476"
+    },
+    {
+      "figure": "en analysis 112 peer dpc0099 ['ZAF', 'SSD', 2024]",
+      "rendered": "-253.963318",
+      "independent": "-253.963318333"
+    },
+    {
+      "figure": "en analysis 113 peer dpc0099 ['ZAF', 'ETH', 2024]",
+      "rendered": "-138.380194",
+      "independent": "-138.380193933"
+    },
+    {
+      "figure": "en analysis 114 median dpc0099 ['ZAF', 2024]",
+      "rendered": "-213.464687",
+      "independent": "-213.464687333"
+    },
+    {
+      "figure": "en analysis 115 range dpc0099 [2024]",
+      "rendered": "354.253113",
+      "independent": "354.253113"
+    },
+    {
+      "figure": "en analysis 116 panel dpc0099 [2015, 2024, True]",
+      "rendered": "61.363636",
+      "independent": "61.36363636363636363636363636"
+    },
+    {
+      "figure": "en analysis 117 panel dpc0099 [2019, 2024, True]",
+      "rendered": "52.272727",
+      "independent": "52.27272727272727272727272727"
+    },
+    {
+      "figure": "en analysis 118 panel dpc0099 [2021, 2024, True]",
+      "rendered": "63.636364",
+      "independent": "63.63636363636363636363636364"
+    },
+    {
+      "figure": "en analysis 119 change dpc0100 ['ZAF', 2019, 2024]",
+      "rendered": "-9,194",
+      "independent": "-9194.0"
+    },
+    {
+      "figure": "en analysis 120 change dpc0100 ['SSD', 2019, 2024]",
+      "rendered": "1,643,563",
+      "independent": "1643563.0"
+    },
+    {
+      "figure": "en analysis 121 change dpc0100 ['ETH', 2019, 2024]",
+      "rendered": "3,418,147",
+      "independent": "3418147.0"
+    },
+    {
+      "figure": "en analysis 122 change dpc0100 ['DZA', 2019, 2024]",
+      "rendered": "2,093",
+      "independent": "2093.0"
+    },
+    {
+      "figure": "en analysis 123 break dpc0100 ['ZAF', 2016, 2017]",
+      "rendered": "25,292",
+      "independent": "25292.0"
+    },
+    {
+      "figure": "en analysis 124 break dpc0100 ['SSD', 2018, 2019]",
+      "rendered": "1,804,899",
+      "independent": "1804899.0"
+    },
+    {
+      "figure": "en analysis 125 peer dpc0100 ['ZAF', 'SSD', 2024]",
+      "rendered": "-3,542,666",
+      "independent": "-3542666.0"
+    },
+    {
+      "figure": "en analysis 126 peer dpc0100 ['ZAF', 'ETH', 2024]",
+      "rendered": "-4,318,003",
+      "independent": "-4318003.0"
+    },
+    {
+      "figure": "en analysis 127 median dpc0100 ['ZAF', 2024]",
+      "rendered": "-2,218,800",
+      "independent": "-2218800.0"
+    },
+    {
+      "figure": "en analysis 128 range dpc0100 [2024]",
+      "rendered": "29,825,816",
+      "independent": "29825816.0"
+    },
+    {
+      "figure": "en analysis 129 panel dpc0100 [2015, 2024, False]",
+      "rendered": "77.272727",
+      "independent": "77.27272727272727272727272727"
+    },
+    {
+      "figure": "en analysis 130 panel dpc0100 [2019, 2024, False]",
+      "rendered": "68.181818",
+      "independent": "68.18181818181818181818181818"
+    },
+    {
+      "figure": "en analysis 131 panel dpc0100 [2021, 2024, False]",
+      "rendered": "66.666667",
+      "independent": "66.66666666666666666666666667"
+    },
+    {
+      "figure": "en analysis 132 change hss0899 ['ZAF', 2019, 2023]",
+      "rendered": "0.663139",
+      "independent": "0.663139340000001"
+    },
+    {
+      "figure": "en analysis 133 change hss0899 ['SSD', 2019, 2023]",
+      "rendered": "2.544322",
+      "independent": "2.544322010000006"
+    },
+    {
+      "figure": "en analysis 134 change hss0899 ['ETH', 2019, 2023]",
+      "rendered": "-0.439768",
+      "independent": "-0.4397678300000010"
+    },
+    {
+      "figure": "en analysis 135 change hss0899 ['DZA', 2019, 2023]",
+      "rendered": "-1.066496",
+      "independent": "-1.066495899999999"
+    },
+    {
+      "figure": "en analysis 136 break hss0899 ['ZAF', 2019, 2020]",
+      "rendered": "0.775212",
+      "independent": "0.775212280000002"
+    },
+    {
+      "figure": "en analysis 137 break hss0899 ['SSD', 2017, 2018]",
+      "rendered": "-10.41783",
+      "independent": "-10.41783047"
+    },
+    {
+      "figure": "en analysis 138 peer hss0899 ['ZAF', 'SSD', 2023]",
+      "rendered": "-2.700355",
+      "independent": "-2.700354570000002"
+    },
+    {
+      "figure": "en analysis 139 peer hss0899 ['ZAF', 'ETH', 2023]",
+      "rendered": "6.106565",
+      "independent": "6.1065645200000014"
+    },
+    {
+      "figure": "en analysis 140 median hss0899 ['ZAF', 2023]",
+      "rendered": "4.427287",
+      "independent": "4.427287100000001"
+    },
+    {
+      "figure": "en analysis 141 range hss0899 [2023]",
+      "rendered": "10.45882",
+      "independent": "10.4588201100000005"
+    },
+    {
+      "figure": "en analysis 142 panel hss0899 [2015, 2023, False]",
+      "rendered": "54.347826",
+      "independent": "54.34782608695652173913043478"
+    },
+    {
+      "figure": "en analysis 143 panel hss0899 [2019, 2023, False]",
+      "rendered": "63.829787",
+      "independent": "63.82978723404255319148936170"
+    },
+    {
+      "figure": "en analysis 144 panel hss0899 [2021, 2023, False]",
+      "rendered": "38.297872",
+      "independent": "38.29787234042553191489361702"
+    },
+    {
+      "figure": "en analysis 145 change jmpw001 ['ZAF', 2019, 2024]",
+      "rendered": "-1.722213",
+      "independent": "-1.72221311550514"
+    },
+    {
+      "figure": "en analysis 146 change jmpw001 ['ETH', 2019, 2024]",
+      "rendered": "2.021429",
+      "independent": "2.02142882432898"
+    },
+    {
+      "figure": "en analysis 147 change jmpw001 ['DZA', 2019, 2024]",
+      "rendered": "-3.189612",
+      "independent": "-3.18961192605025"
+    },
+    {
+      "figure": "en analysis 148 change jmpw001 ['BWA', 2019, 2024]",
+      "rendered": "-3.071917",
+      "independent": "-3.07191678460622"
+    },
+    {
+      "figure": "en analysis 149 break jmpw001 ['ZAF', 2002, 2003]",
+      "rendered": "0.817196",
+      "independent": "0.81719554063744"
+    },
+    {
+      "figure": "en analysis 150 break jmpw001 ['ETH', 2020, 2021]",
+      "rendered": "0.507949",
+      "independent": "0.50794913854367"
+    },
+    {
+      "figure": "en analysis 151 peer jmpw001 ['ZAF', 'ETH', 2024]",
+      "rendered": "54.460363",
+      "independent": "54.46036295300766"
+    },
+    {
+      "figure": "en analysis 152 peer jmpw001 ['ZAF', 'DZA', 2024]",
+      "rendered": "-1.021619",
+      "independent": "-1.02161864933076"
+    },
+    {
+      "figure": "en analysis 153 median jmpw001 ['ZAF', 2024]",
+      "rendered": "40.639521",
+      "independent": "40.639520674236715"
+    },
+    {
+      "figure": "en analysis 154 range jmpw001 [2024]",
+      "rendered": "62.811695",
+      "independent": "62.811694835229061"
+    },
+    {
+      "figure": "en analysis 155 panel jmpw001 [2015, 2024, False]",
+      "rendered": "80.769231",
+      "independent": "80.76923076923076923076923077"
+    },
+    {
+      "figure": "en analysis 156 panel jmpw001 [2019, 2024, False]",
+      "rendered": "76.923077",
+      "independent": "76.92307692307692307692307692"
+    },
+    {
+      "figure": "en analysis 157 panel jmpw001 [2021, 2024, False]",
+      "rendered": "84.615385",
+      "independent": "84.61538461538461538461538462"
+    },
+    {
+      "figure": "en analysis 158 dose dpc0118 ['ZAF', 2019]",
+      "rendered": "2",
+      "independent": "2.0"
+    },
+    {
+      "figure": "en analysis 159 dose dpc0118 ['ZAF', 2022]",
+      "rendered": "2",
+      "independent": "2.0"
+    },
+    {
+      "figure": "en analysis 160 dose dpc0118 ['ZAF', 2025]",
+      "rendered": "2",
+      "independent": "2.0"
+    },
+    {
+      "figure": "en analysis 161 dose dpc0118 ['DZA', 2019]",
+      "rendered": "7",
+      "independent": "7.0"
+    },
+    {
+      "figure": "en analysis 162 dose dpc0118 ['DZA', 2022]",
+      "rendered": "14",
+      "independent": "14.0"
+    },
+    {
+      "figure": "en analysis 163 dose dpc0118 ['DZA', 2025]",
+      "rendered": "5",
+      "independent": "5.0"
+    },
+    {
+      "figure": "en analysis 164 dose dpc0118 ['SSD', 2019]",
+      "rendered": "7",
+      "independent": "7.0"
+    },
+    {
+      "figure": "en analysis 165 dose dpc0118 ['SSD', 2022]",
+      "rendered": "3",
+      "independent": "3.0"
+    },
+    {
+      "figure": "en analysis 166 dose dpc0118 ['SSD', 2025]",
+      "rendered": "3",
+      "independent": "3.0"
+    },
+    {
+      "figure": "en analysis 167 dose dpc0118 ['ETH', 2019]",
+      "rendered": "5",
+      "independent": "5.0"
+    },
+    {
+      "figure": "en analysis 168 dose dpc0118 ['ETH', 2022]",
+      "rendered": "5",
+      "independent": "5.0"
+    },
+    {
+      "figure": "en analysis 169 dose dpc0118 ['ETH', 2025]",
+      "rendered": "3",
+      "independent": "3.0"
+    },
+    {
+      "figure": "en analysis 170 concentration dpc0100 [2019]",
+      "rendered": "35.396195",
+      "independent": "35.39619522784514889523929041"
+    },
+    {
+      "figure": "en analysis 171 concentration dpc0100 [2020]",
+      "rendered": "36.914956",
+      "independent": "36.91495597829588469630868838"
+    },
+    {
+      "figure": "en analysis 172 concentration dpc0100 [2021]",
+      "rendered": "35.373396",
+      "independent": "35.37339553696550786091948260"
+    },
+    {
+      "figure": "en analysis 173 concentration dpc0100 [2022]",
+      "rendered": "39.107435",
+      "independent": "39.10743525232087764873187741"
+    },
+    {
+      "figure": "en analysis 174 concentration dpc0100 [2023]",
+      "rendered": "37.489561",
+      "independent": "37.48956081792869124238626188"
+    },
+    {
+      "figure": "en analysis 175 concentration dpc0100 [2024]",
+      "rendered": "34.582616",
+      "independent": "34.58261647354618216459511189"
+    }
+  ],
+  "tests": {
+    "screens": 12,
+    "analysis_opens": 350,
+    "screenshot_count": 14
+  }
+}
