@@ -1,5 +1,8 @@
 # بوابة صحة أفريقيا | WHO AFRO data portal
 
+**أسئلة يجيبها:** أي البلدان تحسّنت؟ وأين يبقى نقص البيانات نفسه مشكلة؟
+**Questions it answers:** Which countries improved, and where is missing data itself the finding?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -37,3 +40,17 @@ For simulation, enter an assumed annual step, a horizon, and an end target. The 
 | `LOG.md` | سجل التحميل والتنظيف والاختبارات / Acquisition, cleaning and test record |
 | `CODE-GUIDE.md` | شرح السورس وإعادة البناء / Code and rebuild guide |
 | `screenshots/` | لقطات متصفح حقيقية بالعربية والإنجليزية / Real captures in Arabic and English |
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build.py` to run after fetching the data from the source.
